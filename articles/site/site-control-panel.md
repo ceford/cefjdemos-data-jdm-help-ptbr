@@ -20,7 +20,7 @@ local:
 
 ## Captura de Tela
 
-![painel inicial](../../../pt/images/site/site-control-panel/01-home-dashboard.png)
+![painel inicial](../../../ptbr/images/site/site-control-panel/01-home-dashboard.png)
 
 ## Módulos
 
@@ -55,6 +55,12 @@ A parte esquerda de cada ícone liga à lista de itens. A parte direita, o símb
   Excluir arquivos de cache das pastas de cache, incluindo os atuais.
 - **Configuração Global**
   A página de configuração global possui parâmetros que afetam todo o site Joomla. Isso faz da Configuração Global uma das áreas mais importantes no Backend do Joomla. Aqui, muitas opções podem ser alteradas, incluindo, mas não se limitando a Fuso Horário, Idioma, Configuração do Servidor, Configurações de Sessão e Meta Dados.
+
+#### Painel de Notificações
+
+Mostra se algo precisa da sua atenção, como atualizações, substituições alteradas ou solicitações de privacidade urgentes. Verde significa que está tudo bem. Laranja ou vermelho significa que você deve verificar: selecione a notificação para ir para a página certa.
+
+A notificação das extensões fica vermelha quando há atualizações. A partir do Joomla 5.4.9 e 6.2, ela também indica o nome de cada extensão que tem uma atualização de segurança. Instale essas atualizações primeiro.
 
 ## Dicas
 
