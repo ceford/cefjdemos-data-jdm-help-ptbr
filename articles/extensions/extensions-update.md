@@ -30,7 +30,18 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![Lista de atualização de extensões](../../../pt/images/extensions/extensions-update/01-update-list.png)
+![Lista de atualização de extensões](../../../ptbr/images/extensions/extensions-update/01-update-list.png)
+
+## Atualizações de Segurança
+
+A partir do Joomla 5.4.9 e 6.2, uma etiqueta abaixo do nome mostra que uma atualização corrige um problema de segurança e qual é a gravidade desse problema:
+
+- **Critical** (crítico) ou **High** (alto): uma etiqueta vermelha. Instale a atualização o mais rápido possível.
+- **Medium** (médio) ou **Low** (baixo): uma etiqueta laranja.
+
+A etiqueta mostra o problema mais grave corrigido desde a versão que você tem instalada. Pode ser um problema corrigido em uma versão anterior à que está disponível agora.
+
+O desenvolvedor da extensão fornece esta informação. Uma atualização sem etiqueta também pode corrigir um problema de segurança.
 
 ## Dicas
 
